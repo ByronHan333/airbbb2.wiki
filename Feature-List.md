@@ -21,10 +21,10 @@ AirBbB, an Airbnb clone, is a website where you can find stays anytime, anywhere
 
 - Implement Locations with Google Maps API 
 
-### 5. Reviews (01/09/2023, 2 days)
+### 5. Trips (01/09/2023, 2 days)
 
-- Implement reviews functionality
-- Logged-in Users can create, update, or delete reviews
+- Implement trips functionality
+- Logged-in Users can create, update, or delete trips
 
 ### 6. Search Function (01/11/2023, 1 days)
 
